@@ -1,58 +1,26 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+webiste monitoring SPPG MBG 
+penerapan MVC tanpa CRUD dan Database
+saya mengambil referensi dari spotify page and djarum black matcha dan https://bathhouse.com/ untuk fontnya
 
-## About Laravel
+Login
+<img width="1902" height="926" alt="image" src="https://github.com/user-attachments/assets/3efe7b0b-0fa9-46bd-9565-4cc54786df48" />
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Dashboard
+<img width="1901" height="926" alt="image" src="https://github.com/user-attachments/assets/e3f9ee18-ea73-446b-9ff7-7230d7757ca9" />
+<img width="1897" height="930" alt="image" src="https://github.com/user-attachments/assets/f998535a-1b22-4d70-9f39-e397ef7b9440" />
+<img width="1917" height="843" alt="image" src="https://github.com/user-attachments/assets/e6dba1ef-822f-40fa-bec5-b7d038229a86" />
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Pengelolaan
+<img width="1901" height="928" alt="image" src="https://github.com/user-attachments/assets/d33ae47a-cab4-403c-aebc-452121fd1ae4" />
+<img width="1901" height="928" alt="image" src="https://github.com/user-attachments/assets/6d17166c-25ad-45c9-bbae-2d5b2d3bb1f3" />
+<img width="1895" height="707" alt="image" src="https://github.com/user-attachments/assets/a8057c12-a5c9-486f-921b-9dab810dac29" />
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-## Learning Laravel
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Profile
+<img width="1896" height="926" alt="image" src="https://github.com/user-attachments/assets/43e8a8eb-32f2-44d1-a5cb-b2d914bb5c55" />
+<img width="1901" height="935" alt="image" src="https://github.com/user-attachments/assets/93217777-cacd-4be4-b84c-53b8c33fbcc3" />
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
-```
-
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+@ironlad1621g
